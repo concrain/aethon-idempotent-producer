@@ -1,0 +1,730 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "test_publisher.py",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L1",
+      "id": "tests_test_publisher_py",
+      "community": 4,
+      "norm_label": "test_publisher.py"
+    },
+    {
+      "label": "TestValidateMessage",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L14",
+      "id": "tests_test_publisher_testvalidatemessage",
+      "community": 0,
+      "norm_label": "testvalidatemessage"
+    },
+    {
+      "label": ".test_valid_message()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L15",
+      "id": "tests_test_publisher_testvalidatemessage_test_valid_message",
+      "community": 3,
+      "norm_label": ".test_valid_message()"
+    },
+    {
+      "label": ".test_missing_story_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L18",
+      "id": "tests_test_publisher_testvalidatemessage_test_missing_story_id",
+      "community": 0,
+      "norm_label": ".test_missing_story_id()"
+    },
+    {
+      "label": ".test_missing_trace_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L22",
+      "id": "tests_test_publisher_testvalidatemessage_test_missing_trace_id",
+      "community": 0,
+      "norm_label": ".test_missing_trace_id()"
+    },
+    {
+      "label": ".test_empty_story_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L26",
+      "id": "tests_test_publisher_testvalidatemessage_test_empty_story_id",
+      "community": 0,
+      "norm_label": ".test_empty_story_id()"
+    },
+    {
+      "label": ".test_empty_trace_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L30",
+      "id": "tests_test_publisher_testvalidatemessage_test_empty_trace_id",
+      "community": 3,
+      "norm_label": ".test_empty_trace_id()"
+    },
+    {
+      "label": ".test_non_string_story_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L34",
+      "id": "tests_test_publisher_testvalidatemessage_test_non_string_story_id",
+      "community": 0,
+      "norm_label": ".test_non_string_story_id()"
+    },
+    {
+      "label": ".test_non_string_trace_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L38",
+      "id": "tests_test_publisher_testvalidatemessage_test_non_string_trace_id",
+      "community": 0,
+      "norm_label": ".test_non_string_trace_id()"
+    },
+    {
+      "label": ".test_extra_fields_ignored()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L42",
+      "id": "tests_test_publisher_testvalidatemessage_test_extra_fields_ignored",
+      "community": 3,
+      "norm_label": ".test_extra_fields_ignored()"
+    },
+    {
+      "label": "TestPublishWithTraceId",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L53",
+      "id": "tests_test_publisher_testpublishwithtraceid",
+      "community": 1,
+      "norm_label": "testpublishwithtraceid"
+    },
+    {
+      "label": ".test_generates_uuid4_when_missing()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L54",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_missing",
+      "community": 1,
+      "norm_label": ".test_generates_uuid4_when_missing()"
+    },
+    {
+      "label": ".test_generates_uuid4_when_empty()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L63",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_empty",
+      "community": 1,
+      "norm_label": ".test_generates_uuid4_when_empty()"
+    },
+    {
+      "label": ".test_preserves_existing_trace_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L71",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_preserves_existing_trace_id",
+      "community": 2,
+      "norm_label": ".test_preserves_existing_trace_id()"
+    },
+    {
+      "label": ".test_does_not_mutate_input()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L78",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_does_not_mutate_input",
+      "community": 1,
+      "norm_label": ".test_does_not_mutate_input()"
+    },
+    {
+      "label": ".test_rejects_missing_story_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L84",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_rejects_missing_story_id",
+      "community": 2,
+      "norm_label": ".test_rejects_missing_story_id()"
+    },
+    {
+      "label": ".test_rejects_non_string_story_id()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L88",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_rejects_non_string_story_id",
+      "community": 2,
+      "norm_label": ".test_rejects_non_string_story_id()"
+    },
+    {
+      "label": ".test_publishes_via_callback()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L92",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_publishes_via_callback",
+      "community": 1,
+      "norm_label": ".test_publishes_via_callback()"
+    },
+    {
+      "label": ".test_returns_published_copy()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L99",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_returns_published_copy",
+      "community": 1,
+      "norm_label": ".test_returns_published_copy()"
+    },
+    {
+      "label": ".test_unique_trace_ids_per_call()",
+      "file_type": "code",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L107",
+      "id": "tests_test_publisher_testpublishwithtraceid_test_unique_trace_ids_per_call",
+      "community": 2,
+      "norm_label": ".test_unique_trace_ids_per_call()"
+    },
+    {
+      "label": "Tests for aethon_idempotent_producer.publisher.",
+      "file_type": "rationale",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L1",
+      "id": "tests_test_publisher_rationale_1",
+      "community": 4,
+      "norm_label": "tests for aethon_idempotent_producer.publisher."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon_idempotent_producer/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_idempotent_producer_init_py",
+      "community": 5,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "aethon-idempotent-producer: publish-side idempotency guards.",
+      "file_type": "rationale",
+      "source_file": "src/aethon_idempotent_producer/__init__.py",
+      "source_location": "L1",
+      "id": "aethon_idempotent_producer_init_rationale_1",
+      "community": 5,
+      "norm_label": "aethon-idempotent-producer: publish-side idempotency guards."
+    },
+    {
+      "label": "publisher.py",
+      "file_type": "code",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L1",
+      "id": "src_aethon_idempotent_producer_publisher_py",
+      "community": 6,
+      "norm_label": "publisher.py"
+    },
+    {
+      "label": "validate_message()",
+      "file_type": "code",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L18",
+      "id": "aethon_idempotent_producer_publisher_validate_message",
+      "community": 3,
+      "norm_label": "validate_message()"
+    },
+    {
+      "label": "publish_with_trace_id()",
+      "file_type": "code",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L42",
+      "id": "aethon_idempotent_producer_publisher_publish_with_trace_id",
+      "community": 2,
+      "norm_label": "publish_with_trace_id()"
+    },
+    {
+      "label": "Publish-side idempotency: trace_id generation + schema validation.  Every messag",
+      "file_type": "rationale",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L1",
+      "id": "aethon_idempotent_producer_publisher_rationale_1",
+      "community": 6,
+      "norm_label": "publish-side idempotency: trace_id generation + schema validation.  every messag"
+    },
+    {
+      "label": "Validate message schema before publish.      Checks:     - All required fields p",
+      "file_type": "rationale",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L19",
+      "id": "aethon_idempotent_producer_publisher_rationale_19",
+      "community": 3,
+      "norm_label": "validate message schema before publish.      checks:     - all required fields p"
+    },
+    {
+      "label": "Copy message, ensure trace_id, validate, and publish.      Args:         message",
+      "file_type": "rationale",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L46",
+      "id": "aethon_idempotent_producer_publisher_rationale_46",
+      "community": 2,
+      "norm_label": "copy message, ensure trace_id, validate, and publish.      args:         message"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_publisher_py",
+      "target": "tests_test_publisher_testvalidatemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "tests_test_publisher_py",
+      "target": "tests_test_publisher_testpublishwithtraceid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_publisher_rationale_1",
+      "target": "tests_test_publisher_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_valid_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_missing_story_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_missing_trace_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_empty_story_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_empty_trace_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_non_string_story_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_non_string_trace_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage",
+      "target": "tests_test_publisher_testvalidatemessage_test_extra_fields_ignored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_valid_message",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_missing_story_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_missing_trace_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_empty_story_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_empty_trace_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_non_string_story_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_non_string_trace_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testvalidatemessage_test_extra_fields_ignored",
+      "target": "aethon_idempotent_producer_publisher_validate_message"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_empty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_preserves_existing_trace_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_does_not_mutate_input",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_rejects_missing_story_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_rejects_non_string_story_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_publishes_via_callback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_returns_published_copy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid",
+      "target": "tests_test_publisher_testpublishwithtraceid_test_unique_trace_ids_per_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_missing",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_generates_uuid4_when_empty",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_preserves_existing_trace_id",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_does_not_mutate_input",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_rejects_missing_story_id",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_rejects_non_string_story_id",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_publishes_via_callback",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_returns_published_copy",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_publisher.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "tests_test_publisher_testpublishwithtraceid_test_unique_trace_ids_per_call",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "aethon_idempotent_producer_init_rationale_1",
+      "target": "src_aethon_idempotent_producer_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_aethon_idempotent_producer_publisher_py",
+      "target": "aethon_idempotent_producer_publisher_validate_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "src_aethon_idempotent_producer_publisher_py",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "aethon_idempotent_producer_publisher_rationale_1",
+      "target": "src_aethon_idempotent_producer_publisher_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "aethon_idempotent_producer_publisher_publish_with_trace_id",
+      "target": "aethon_idempotent_producer_publisher_validate_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "aethon_idempotent_producer_publisher_rationale_19",
+      "target": "aethon_idempotent_producer_publisher_validate_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon_idempotent_producer/publisher.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "aethon_idempotent_producer_publisher_rationale_46",
+      "target": "aethon_idempotent_producer_publisher_publish_with_trace_id",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "9c8fc9fa68fa488b2acf548f9201cddcae5e2c92"
+}
