@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import copy
 import uuid
+from collections.abc import Callable
 
 _REQUIRED_FIELDS = ("story_id", "trace_id")
 
@@ -41,7 +42,7 @@ def validate_message(message: dict) -> None:
 
 def publish_with_trace_id(
     message: dict,
-    publish_fn: callable,
+    publish_fn: Callable[[dict], None],
 ) -> dict:
     """Copy message, ensure trace_id, validate, and publish.
 
