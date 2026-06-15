@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9c8fc9fa`
+- Built from commit: `04698c70`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,7 +36,7 @@
 
 ## Surprising Connections (you probably didn't know these)
 - `publish_with_trace_id()` --calls--> `validate_message()`  [EXTRACTED]
-  src/aethon_idempotent_producer/publisher.py → src/aethon_idempotent_producer/publisher.py  _Bridges community 3 → community 2_
+  src/aethon_idempotent_producer/publisher.py → src/aethon_idempotent_producer/publisher.py  _Bridges community 3 → community 1_
 
 ## Communities (7 total, 7 thin omitted)
 
@@ -48,11 +48,11 @@
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `publish_with_trace_id()` connect `Community 2` to `Community 1`, `Community 3`, `Community 6`?**
+- **Why does `publish_with_trace_id()` connect `Community 1` to `Community 2`, `Community 3`, `Community 6`?**
   _High betweenness centrality (0.416) - this node is a cross-community bridge._
-- **Why does `validate_message()` connect `Community 3` to `Community 0`, `Community 2`, `Community 6`?**
+- **Why does `validate_message()` connect `Community 3` to `Community 0`, `Community 1`, `Community 6`?**
   _High betweenness centrality (0.394) - this node is a cross-community bridge._
-- **Why does `TestPublishWithTraceId` connect `Community 1` to `Community 2`, `Community 4`?**
+- **Why does `TestPublishWithTraceId` connect `Community 2` to `Community 1`, `Community 4`?**
   _High betweenness centrality (0.135) - this node is a cross-community bridge._
 - **Are the 9 inferred relationships involving `publish_with_trace_id()` (e.g. with `.test_generates_uuid4_when_missing()` and `.test_generates_uuid4_when_empty()`) actually correct?**
   _`publish_with_trace_id()` has 9 INFERRED edges - model-reasoned connections that need verification._
