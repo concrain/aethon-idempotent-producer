@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dd7893f9`
+- Built from commit: `34d527e3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -39,7 +39,7 @@
 
 ## Surprising Connections (you probably didn't know these)
 - `publish_with_trace_id()` --calls--> `validate_message()`  [EXTRACTED]
-  src/aethon_idempotent_producer/publisher.py → src/aethon_idempotent_producer/publisher.py  _Bridges community 4 → community 1_
+  src/aethon_idempotent_producer/publisher.py → src/aethon_idempotent_producer/publisher.py  _Bridges community 3 → community 1_
 
 ## Communities (9 total, 5 thin omitted)
 
@@ -51,7 +51,7 @@ Nodes (11): aethon-idempotent-producer, API summary, code:python (from aethon_id
 Cohesion: 0.29
 Nodes (3): publish_with_trace_id(), Copy message, ensure trace_id, validate, and publish.      Args:         message, Copy message, ensure trace_id, validate, and publish.      Args:         message
 
-### Community 4 - "Community 4"
+### Community 3 - "Community 3"
 Cohesion: 0.33
 Nodes (3): Validate message schema before publish.      Checks:     - All required fields p, Validate message schema before publish.      Checks:     - All required fields p, validate_message()
 
@@ -67,9 +67,9 @@ Nodes (3): [0.1.0] - 2026-05-31, Added, Changelog
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `publish_with_trace_id()` connect `Community 1` to `Community 8`, `Community 2`, `Community 4`?**
+- **Why does `publish_with_trace_id()` connect `Community 1` to `Community 8`, `Community 2`, `Community 3`?**
   _High betweenness centrality (0.176) - this node is a cross-community bridge._
-- **Why does `validate_message()` connect `Community 4` to `Community 8`, `Community 1`, `Community 3`?**
+- **Why does `validate_message()` connect `Community 3` to `Community 8`, `Community 1`, `Community 4`?**
   _High betweenness centrality (0.167) - this node is a cross-community bridge._
 - **Why does `TestPublishWithTraceId` connect `Community 2` to `Community 1`, `Community 7`?**
   _High betweenness centrality (0.059) - this node is a cross-community bridge._

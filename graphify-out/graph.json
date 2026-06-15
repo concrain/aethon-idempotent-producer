@@ -18,7 +18,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L14",
       "id": "tests_test_publisher_testvalidatemessage",
-      "community": 3,
+      "community": 4,
       "norm_label": "testvalidatemessage"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L15",
       "id": "tests_test_publisher_testvalidatemessage_test_valid_message",
-      "community": 3,
+      "community": 4,
       "norm_label": ".test_valid_message()"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L18",
       "id": "tests_test_publisher_testvalidatemessage_test_missing_story_id",
-      "community": 3,
+      "community": 4,
       "norm_label": ".test_missing_story_id()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L34",
       "id": "tests_test_publisher_testvalidatemessage_test_non_string_story_id",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_non_string_story_id()"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L38",
       "id": "tests_test_publisher_testvalidatemessage_test_non_string_trace_id",
-      "community": 3,
+      "community": 4,
       "norm_label": ".test_non_string_trace_id()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L71",
       "id": "tests_test_publisher_testpublishwithtraceid_test_preserves_existing_trace_id",
-      "community": 2,
+      "community": 1,
       "norm_label": ".test_preserves_existing_trace_id()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/idempotent-producer/tests/test_publisher.py",
       "source_location": "L92",
       "id": "tests_test_publisher_testpublishwithtraceid_test_publishes_via_callback",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_publishes_via_callback()"
     },
     {
@@ -225,7 +225,7 @@
       "source_file": "src/aethon_idempotent_producer/publisher.py",
       "source_location": "L19",
       "id": "aethon_idempotent_producer_publisher_validate_message",
-      "community": 4,
+      "community": 3,
       "norm_label": "validate_message()"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "src/aethon_idempotent_producer/publisher.py",
       "source_location": "L20",
       "id": "aethon_idempotent_producer_publisher_rationale_20",
-      "community": 4,
+      "community": 3,
       "norm_label": "validate message schema before publish.      checks:     - all required fields p"
     },
     {
@@ -431,7 +431,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_idempotent_producer/publisher.py",
       "source_location": "L19",
-      "community": 4,
+      "community": 3,
       "norm_label": "validate message schema before publish.      checks:     - all required fields p",
       "id": "aethon_idempotent_producer_publisher_rationale_19"
     },
@@ -1106,5 +1106,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dd7893f9b6d779046861d7cf3ce62a210d0765f3"
+  "built_at_commit": "34d527e3523bb9e72797f27a3c0cb702dff86baa"
 }
