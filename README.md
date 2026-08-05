@@ -7,18 +7,20 @@ depends: [infra/sidecar/redis]
 
 # aethon-idempotent-producer
 
-Publish-side idempotency guards for the aethon pipeline. Every message published
-to RabbitMQ or Redis Streams must carry a valid `trace_id`. This package
-enforces that contract at the publish boundary -- defense-in-depth against
-empty or missing trace identifiers reaching consumers.
+Transport-agnostic publish-side idempotency guard. Every message published
+through the aethon pipeline must carry a valid `trace_id`. This package
+enforces that contract at the publish boundary via callback injection --
+the caller provides a `publish_fn`, the library validates and enriches the
+message before invoking it. Zero transport knowledge, zero runtime dependencies.
 
 ## What breaks without this?
 
-Without this package, messages can be published without a `trace_id`. The
-consumer-side dedup key (`seen:processed:{story_id}:{trace_id}`) becomes
+Without this package, any producer can publish a message without a `trace_id`.
+The consumer-side dedup key (`seen:processed:{story_id}:{trace_id}`) becomes
 meaningless when `trace_id` is empty -- all messages for a story collide on
-the same key. The consumer rejects the first duplicate and silently drops every
-subsequent message, or worse, enters an infinite requeue loop.
+the same key. The guard is abstract: it validates and enriches a dict, then
+delegates to whatever `publish_fn` the caller provides (RabbitMQ, Redis
+Streams, or any future transport).
 
 ## How do I use it?
 
