@@ -1,3 +1,10 @@
+---
+module: infra/sidecar/idempotent-producer
+type: library
+owner: god-node
+depends: [infra/sidecar/redis]
+---
+
 # aethon-idempotent-producer
 
 Publish-side idempotency guards for the aethon pipeline. Every message published
