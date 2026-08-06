@@ -3,6 +3,7 @@ module: infra/sidecar/idempotent-producer
 type: library
 owner: god-node
 depends: [infra/sidecar/redis]
+last-verified: 2026-08-06
 ---
 
 # aethon-idempotent-producer
