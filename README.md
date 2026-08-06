@@ -2,7 +2,8 @@
 module: infra/sidecar/idempotent-producer
 type: library
 owner: god-node
-depends: [infra/sidecar/redis]
+depends: []
+consumers: [infra/sidecar/chassis]
 last-verified: 2026-08-06
 ---
 
@@ -65,6 +66,10 @@ flowchart TD
     CHK_FIELDS -- Valid --> PUBLISH[publish_fn callback]
     PUBLISH --> RETURN[Return published copy]
 ```
+
+`aethon-chassis` re-exports `publish_with_trace_id` and `validate_message`
+directly (`src/aethon_chassis/__init__.py`), so services typically call this
+package through the chassis import rather than depending on it directly.
 
 ## API summary
 
