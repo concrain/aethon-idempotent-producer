@@ -108,3 +108,6 @@ message dict is never mutated -- a shallow copy is used.
 - HANDOFF-02: Implementation handoff
 - Companion package: `aethon-idempotent-consumer` (consume-side guards)
 - Graphify report: `graphify-out/GRAPH_REPORT.md`
+
+
+Last verified: 2026-08-08
