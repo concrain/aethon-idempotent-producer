@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis]
 related: [brain:rule:idempotent-consumption, brain:arch:distributed-patterns]
-last-verified: 2026-08-06
+last-verified: 2026-08-24T06:25:19Z
 ---
 
 # aethon-idempotent-producer
@@ -111,4 +111,4 @@ message dict is never mutated -- a shallow copy is used.
 - Graphify report: `graphify-out/GRAPH_REPORT.md`
 
 
-Last verified: 2026-08-08
+Last verified: 2026-08-24
