@@ -11,6 +11,9 @@ from __future__ import annotations
 
 import copy
 import uuid
+
+from opentelemetry import trace
+from opentelemetry.propagate import inject
 from collections.abc import Callable
 
 _REQUIRED_FIELDS = ("story_id", "trace_id")
@@ -59,8 +62,12 @@ def publish_with_trace_id(
         ValueError: if story_id is empty.
     """
     msg = copy.copy(message)
+    ctx = trace.get_current_span().get_span_context()
     if not msg.get("trace_id"):
-        msg["trace_id"] = str(uuid.uuid4())
+        msg["trace_id"] = format(ctx.trace_id, "032x") if ctx.is_valid else str(uuid.uuid4())
+    carrier: dict[str, str] = {}
+    inject(carrier)
+    msg.update(carrier)
     validate_message(msg)
     publish_fn(msg)
     return msg
