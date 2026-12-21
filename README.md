@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis]
 related: [rules:rule:idempotent-consumption, knowledge:arch:distributed-patterns]
-last-verified: 2026-12-16T20:48:19Z
+last-verified: 2026-12-21T12:01:29Z
 ---
 
 # aethon-idempotent-producer

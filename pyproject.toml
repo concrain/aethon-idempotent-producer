@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aethon-idempotent-producer"
-version = "0.2.0"
+version = "0.2.1"
 description = "Publish-side idempotency — trace_id generation + schema validation"
 requires-python = "==3.13.*"
 dependencies = [
