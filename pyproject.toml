@@ -3,6 +3,7 @@ requires = ["hatchling==1.27.0"]
 build-backend = "hatchling.build"
 
 [project]
+license = "MIT"
 name = "aethon-idempotent-producer"
 version = "0.2.1"
 description = "Publish-side idempotency — trace_id generation + schema validation"
