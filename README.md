@@ -44,7 +44,7 @@ The input dict is never mutated; the published copy is returned.
 ```mermaid
 flowchart TD
     msg[message dict] --> copy[shallow copy]
-    copy --> has{trace_id present<br/>and non-empty?}
+    copy --> has{"trace_id present and non-empty?"}
     has -- no --> gen[trace_id = uuid4]
     has -- yes --> keep[keep it]
     gen --> val["validate_message"]
