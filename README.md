@@ -16,6 +16,24 @@ enforces that contract at the publish boundary via callback injection --
 the caller provides a `publish_fn`, the library validates and enriches the
 message before invoking it. Zero transport knowledge, zero runtime dependencies.
 
+## Install
+
+This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
+
+```toml
+[pypi-dependencies]
+aethon-idempotent-producer = { path = "../idempotent-producer", editable = true }
+```
+
+Or take it through the chassis, which re-exports every sidecar from one install:
+
+```toml
+[pypi-dependencies]
+aethon-chassis = { path = "../chassis", editable = true }
+```
+
+Source: https://github.com/concrain/aethon-idempotent-producer
+
 ## What breaks without this?
 
 Without this package, any producer can publish a message without a `trace_id`.
